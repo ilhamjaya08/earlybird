@@ -1,0 +1,31 @@
+name: "Gradient Launch"
+description: "Get early access to our amazing new product!"
+theme: "gradient"
+form:
+  fields:
+    - name: "email"
+      type: "email"
+      label: "Email Address"
+      placeholder: "Enter your email"
+      required: true
+    - name: "name"
+      type: "text"
+      label: "Full Name"
+      placeholder: "Your name"
+      required: true
+    - name: "company"
+      type: "text"
+      label: "Company"
+      placeholder: "Your company (optional)"
+      required: false
+features:
+  captcha: false
+  social_links:
+    twitter: "https://twitter.com/yourcompany"
+    github: "https://github.com/yourcompany"
+    website: "https://yourcompany.com"
+branding:
+  logo: ""
+  favicon: ""
+  primary_color: "#8b5cf6"
+  accent_color: "#7c3aed"

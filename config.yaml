@@ -1,0 +1,26 @@
+name: "StartupLab"
+description: "Join the revolution of innovative entrepreneurs and creators"
+theme: "startup"
+form:
+  fields:
+    - name: "email"
+      type: "email"
+      label: "Email Address"
+      placeholder: "Enter your email"
+      required: true
+    - name: "name"
+      type: "text"
+      label: "Full Name"
+      placeholder: "Your name"
+      required: true
+features:
+  captcha: false
+  social_links:
+    twitter: "https://twitter.com/startuplab"
+    github: "https://github.com/startuplab"
+    website: "https://startuplab.co"
+branding:
+  logo: ""
+  favicon: ""
+  primary_color: "#10b981"
+  accent_color: "#059669"

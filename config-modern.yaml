@@ -1,0 +1,26 @@
+name: "Modern App"
+description: "Experience the future of digital innovation"
+theme: "modern"
+form:
+  fields:
+    - name: "email"
+      type: "email"
+      label: "Email Address"
+      placeholder: "Enter your email"
+      required: true
+    - name: "name"
+      type: "text"
+      label: "Full Name"
+      placeholder: "Enter your name"
+      required: true
+features:
+  captcha: false
+  social_links:
+    twitter: "https://twitter.com/modernapp"
+    github: "https://github.com/modernapp"
+    website: "https://modernapp.co"
+branding:
+  logo: ""
+  favicon: ""
+  primary_color: "#3b82f6"
+  accent_color: "#1d4ed8"

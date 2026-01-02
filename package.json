@@ -1,0 +1,29 @@
+{
+  "name": "earlybird-cli",
+  "version": "2.1.0",
+  "description": "Customizable waitlist boilerplate with Hono.js and Tailwind CSS",
+  "type": "module",
+  "bin": {
+    "earlybird": "./cli.js"
+  },
+  "scripts": {
+    "dev": "concurrently \"tsx watch src/index.ts\" \"pnpm css:watch\"",
+    "build": "tsc && pnpm css:build",
+    "start": "node dist/index.js",
+    "css:build": "tailwindcss -i ./src/styles/input.css -o ./public/output.css",
+    "css:watch": "tailwindcss -i ./src/styles/input.css -o ./public/output.css --watch"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.6",
+    "hono": "^4.11.3",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.11.17",
+    "concurrently": "^8.2.2",
+    "tailwindcss": "^3.4.0",
+    "tsx": "^4.7.1",
+    "typescript": "^5.8.3"
+  }
+}

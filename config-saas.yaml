@@ -1,0 +1,31 @@
+name: "SaaS Platform"
+description: "Transform your workflow with our next-generation productivity platform"
+theme: "saas"
+form:
+  fields:
+    - name: "email"
+      type: "email"
+      label: "Work Email"
+      placeholder: "you@company.com"
+      required: true
+    - name: "name"
+      type: "text"
+      label: "Full Name"
+      placeholder: "Your full name"
+      required: true
+    - name: "company"
+      type: "text"
+      label: "Company"
+      placeholder: "Your company name"
+      required: false
+features:
+  captcha: false
+  social_links:
+    twitter: "https://twitter.com/saasplatform"
+    github: ""
+    website: "https://saasplatform.com"
+branding:
+  logo: ""
+  favicon: ""
+  primary_color: "#4f46e5"
+  accent_color: "#3730a3"

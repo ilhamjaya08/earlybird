@@ -1,0 +1,31 @@
+name: "Luxe Collection"
+description: "Exclusive access to our premium lifestyle platform"
+theme: "premium"
+form:
+  fields:
+    - name: "email"
+      type: "email"
+      label: "Email Address"
+      placeholder: "Enter your email"
+      required: true
+    - name: "name"
+      type: "text"
+      label: "Full Name"
+      placeholder: "Your full name"
+      required: true
+    - name: "phone"
+      type: "tel"
+      label: "Phone Number"
+      placeholder: "Your phone number"
+      required: false
+features:
+  captcha: false
+  social_links:
+    twitter: ""
+    github: ""
+    website: "https://luxecollection.com"
+branding:
+  logo: ""
+  favicon: ""
+  primary_color: "#7c3aed"
+  accent_color: "#5b21b6"

@@ -1,0 +1,21 @@
+name: "Minimal Waitlist"
+description: "Simple and clean waitlist signup"
+theme: "minimal"
+form:
+  fields:
+    - name: "email"
+      type: "email"
+      label: "Email"
+      placeholder: "your@email.com"
+      required: true
+features:
+  captcha: false
+  social_links:
+    twitter: ""
+    github: ""
+    website: ""
+branding:
+  logo: ""
+  favicon: ""
+  primary_color: "#000000"
+  accent_color: "#333333"
